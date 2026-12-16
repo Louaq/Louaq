@@ -43,20 +43,6 @@ I build tools for technical writing and reading, working with **TypeScript, Astr
       <p><a href="https://github.com/Louaq/sts-status">Code</a></p>
     </td>
   </tr>
-  <tr>
-    <td width="55%" valign="top">
-      <h3>🧮 <a href="https://github.com/Louaq/TexStudio">TexStudio ↗</a></h3>
-      <p>A desktop app for recognizing LaTeX formulas from screenshots and images using the SimpleTex API.</p>
-    </td>
-    <td width="45%" valign="top">
-      <p>
-  <img src="https://img.shields.io/badge/Electron-BC52EE?style=flat&amp;logo=electron&amp;logoColor=white" height="20" alt="Electron" />
-  <img src="https://img.shields.io/badge/React-FF3E00?style=flat&amp;logo=react&amp;logoColor=white" height="20" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logo=typescript&amp;logoColor=white" height="20" alt="TypeScript" />
-      </p>
-      <p><a href="https://github.com/Louaq/TexStudio">Code</a> &middot; <a href="https://github.com/Louaq/TexStudio/releases">Downloads</a></p>
-    </td>
-  </tr>
 </table>
 
 ## 🛠️ Tech stack
