@@ -43,6 +43,19 @@ I build tools for technical writing and reading, working with **TypeScript, Astr
       <p><a href="https://github.com/Louaq/sts-status">Code</a></p>
     </td>
   </tr>
+  <tr>
+  <td width="55%" valign="top">
+    <h3>📡 <a href="https://github.com/Louaq/pdf2zh-launcher">pdf2zh-launcher ↗</a></h3>
+    <p>PDF2zh for Zotero launcher.</p>
+  </td>
+  <td width="45%" valign="top">
+    <p>
+      <img src="https://img.shields.io/badge/C%23-9B56CE?style=flat&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTEyIDIgOSA1djEwbC05IDUtOS01Vjd6IE0xNCA5YTQgNCAwIDEgMCAwIDYiLz48L3N2Zz4%3D" height="20" alt="C#" />
+<img src="https://img.shields.io/badge/PowerShell-28659D?style=flat&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTUgNGgxN2wtMyAxNkgyeiBtMyA0IDQgNC01IDRtNiAwaDMiLz48L3N2Zz4%3D" height="20" alt="PowerShell" />
+    </p>
+    <p><a href="https://github.com/Louaq/pdf2zh-launcher">Code</a></p>
+  </td>
+</tr>
 </table>
 
 ## 🛠️ Tech stack
