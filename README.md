@@ -1,7 +1,5 @@
 <h1 align="center">Hi, I'm Louaq 👋</h1>
 
-**Developer · Open-source builder · Computer vision enthusiast**
-
 I build tools for technical writing and reading, working with **TypeScript, Astro, and Svelte** on the web and **Python and PyTorch** for image analysis. My research interests include multimodal learning and medical image segmentation.
 
 <p>
